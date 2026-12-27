@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I am a 3rd year <i>happy</i> Ph.D. student at École Nationale des Ponts et Chaussées, IP Paris (IMAGINE Lab) and École Polytechnique, IP Paris (VISTA Lab). I am supervised by [David Picard](https://davidpicard.github.io/) and [Vicky Kalogeiton](https://vicky.kalogeiton.info/).
+I am a <i>happy</i> Ph.D. student at École Nationale des Ponts et Chaussées, IP Paris (IMAGINE Lab) and École Polytechnique, IP Paris (VISTA Lab). I am supervised by [David Picard](https://davidpicard.github.io/) and [Vicky Kalogeiton](https://vicky.kalogeiton.info/).
 
 - 🔭 I’m currently working on text-to-image generative models.
 - 🧑‍🏫 My research lies in multi-modal generative models and the generalization of such models.
